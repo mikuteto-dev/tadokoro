@@ -825,3 +825,7 @@ Oh my god❗ Tadokoro's tweets are so popular! You're a shady guy at school, but
 また学校……そうじゃねえ……来いよ…❔✊ MINNAでASOBOうぜ
 ……醒めちまったこの街に……………熱いのは………俺たちのDRIVING
 ```
+
+```text
+田❗笑
+```
