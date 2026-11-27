@@ -829,3 +829,8 @@ Oh my god❗ Tadokoro's tweets are so popular! You're a shady guy at school, but
 ```text
 田❗笑
 ```
+
+```text
+ヤイイェコプシㇼポ‼️（笑） タドコロ アエイワンケ イタㇰ トゥマノ オカ イサム‼️ ポンシャコ ナイキ トゥマタ イワㇰ イタㇰ アㇰサ イサム
+ウネノ アニ ポンシャコ オイタㇰ イサム チュㇷ゚ アネ❓✊ モイイェ モコㇿ アイネ😁
+```
